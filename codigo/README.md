@@ -10,6 +10,7 @@ otras fuentes. Son exactamente los que han construido la versión publicada en e
 | `xlsx.py` | Lee las hojas de cálculo de la IGAE y de Hacienda solo con la biblioteca estándar de Python. |
 | `descargar_documentos.py` | Descarga los programas y acuerdos de la página de promesas desde su copia en el Internet Archive y comprueba que su huella sha256 es la verificada. |
 | `promesas/documentos.json` | El catálogo de esos documentos: partido, título, páginas, dirección original, copia del archivo, huella y notas. |
+| `promesas/leg16/documentos.json` | Lo mismo para la XVI Legislatura: los programas del 29/11/2026 de las candidaturas con diputados, con el escrutinio del que sale la lista. |
 | `promesas/INSTRUCCIONES.md` | Las reglas exactas con las que se clasifican las frases de esos documentos (promesa o no, y por qué). |
 | `promesas/INSTRUCCIONES_HECHOS.md` | Las reglas con las que se decide si una norma trata la misma medida que una promesa. |
 | `promesas/candidatos_hechos.py`, `comparar_hechos.py`, `aplicar_hechos.py` | Búsqueda de candidatos por palabras, comparación de las dos pasadas independientes con su arbitraje y su auditoría. |

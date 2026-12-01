@@ -1,0 +1,413 @@
+{
+ "legislatura": "XVI",
+ "comprobado": "2026-12-01",
+ "criterio": "Programas de las elecciones generales del 29/11/2026 de todas las candidaturas que obtuvieron diputados en el Congreso, según el escrutinio provisional del Ministerio del Interior (99,99 % de mesas). Cada documento, en su publicación original y en una copia del Internet Archive con su huella sha256. El acuerdo de Gobierno y los de investidura se añadirán cuando se firmen.",
+ "escrutinio": {
+  "fuente": "Ministerio del Interior, resultados provisionales de las elecciones generales del 29/11/2026 (escrutinio a las 03:12 del 30/11, 99,99 % de mesas)",
+  "url": "https://resultados.29neleccionesgenerales.es/",
+  "provisional": true,
+  "aviso": "Hasta la proclamación de electos por las juntas electorales los escaños son provisionales.",
+  "candidaturas": [
+   [
+    "PP",
+    132
+   ],
+   [
+    "PSOE",
+    116
+   ],
+   [
+    "Vox",
+    52
+   ],
+   [
+    "ERC",
+    11
+   ],
+   [
+    "Frente Amplio",
+    10
+   ],
+   [
+    "EH Bildu",
+    7
+   ],
+   [
+    "Junts",
+    5
+   ],
+   [
+    "Adelante Andalucía",
+    4
+   ],
+   [
+    "Compromís",
+    3
+   ],
+   [
+    "BNG",
+    3
+   ],
+   [
+    "EAJ-PNV",
+    3
+   ],
+   [
+    "CC-Municipalistas Primero Canarias",
+    2
+   ],
+   [
+    "UPN-PP",
+    2
+   ]
+  ]
+ },
+ "documentos": [
+  {
+   "id": "pp-programa",
+   "tipo": "programa",
+   "partidos": [
+    "PP"
+   ],
+   "titulo": "Reconstrucción Nacional. Programa electoral (249 medidas)",
+   "idioma": "es",
+   "paginas": 64,
+   "fichero": "pp_programa_29N_2026.pdf",
+   "bytes": 12304990,
+   "sha256": "ae0c35d7ef3faf540acaa79d47abbe3ae2bf56a3a755c4e78a8f5bf3ea49789c",
+   "original": "https://programaelectoralpp.com/programa-electoral.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261129081219/https://programaelectoralpp.com/programa-electoral.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261129081219id_/https://programaelectoralpp.com/programa-electoral.pdf",
+   "en_alcance": true,
+   "nota": "Publicado en programaelectoralpp.com, enlazado desde pp.es. La prensa difundió otra maqueta del mismo texto (82 páginas); las dos acaban en la medida 249."
+  },
+  {
+   "id": "psoe-programa",
+   "tipo": "programa",
+   "partidos": [
+    "PSOE"
+   ],
+   "titulo": "La fuerza de seguir avanzando. Programa elecciones generales 29 noviembre 2026",
+   "idioma": "es",
+   "paginas": 114,
+   "fichero": "psoe_programa_29N_2026.pdf",
+   "bytes": 11983706,
+   "sha256": "e9c8341339538b550641b6ddb1c3fdfeef7fda6a8a1a4be9e8d6a44cbc229bf5",
+   "original": "https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26-1.pdf",
+   "original_estado": "bloquea las descargas automáticas",
+   "archivo": "https://web.archive.org/web/20261127174935/https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26-1.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261127174935id_/https://www.psoe.es/media-content/2026/11/PROGRAMAPSOE29N26-1.pdf",
+   "en_alcance": true,
+   "nota": "psoe.es responde a las descargas automáticas con una página anti-bots (Incapsula) en vez del PDF; el documento se ha comprobado en la captura del Internet Archive del 27/11/2026. La copia que difundió la prensa (elindependiente.com, 7,6 MB) es otra exportación del mismo programa."
+  },
+  {
+   "id": "vox-programa",
+   "tipo": "programa",
+   "partidos": [
+    "Vox"
+   ],
+   "titulo": "Programa electoral (115 medidas)",
+   "idioma": "es",
+   "paginas": 66,
+   "fichero": "vox_programa_29N_2026.pdf",
+   "bytes": 14536418,
+   "sha256": "065abf6720be2f7b19b8e911920c2ee2ce5c2059d0ae8bf09770bc790ed11b65",
+   "original": "https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261129224321/https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261129224321id_/https://www.voxespana.es/wp-content/uploads/2026/11/Programa-completo-A5-1.pdf",
+   "en_alcance": true,
+   "nota": "La prensa difundió otra maqueta (55 páginas) del mismo texto."
+  },
+  {
+   "id": "erc-programa",
+   "tipo": "programa",
+   "partidos": [
+    "ERC"
+   ],
+   "titulo": "Eleccions al Congrés 2026. Programa electoral. Pel país. Per la gent. Pel futur.",
+   "idioma": "ca",
+   "paginas": 48,
+   "fichero": "erc_programa_29N_2026.pdf",
+   "bytes": 300005,
+   "sha256": "f0b6d8e0bf7fc6a75206ac4a6b0b7e0e31745b147fae86d341916562d6a433fd",
+   "original": "https://esquerrarepublicana.cat/documents/e2026-programa.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261127092301/https://esquerrarepublicana.cat/documents/e2026-programa.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261127092301id_/https://esquerrarepublicana.cat/documents/e2026-programa.pdf",
+   "en_alcance": true,
+   "nota": "Solo en catalán. Hay una versión de lectura fácil de 11 páginas que no se incluye."
+  },
+  {
+   "id": "fa-programa",
+   "tipo": "programa",
+   "partidos": [
+    "Frente Amplio"
+   ],
+   "titulo": "Programa electoral de Frente Amplio",
+   "idioma": "es",
+   "paginas": 158,
+   "fichero": "frenteamplio_programa_29N_2026.pdf",
+   "bytes": 1178304,
+   "sha256": "f0534f92cd10f13846268fb73769bee78418c6a67590aac7de3b279b83e6aa61",
+   "original": "https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261125190231/https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261125190231id_/https://frenteamplio.info/pdf/ProgramaFrenteAmplio.pdf",
+   "en_alcance": true,
+   "nota": "Versión actualizada el 23/11/2026 (158 páginas); la prensa difundió el 16/11 una anterior de 151 páginas."
+  },
+  {
+   "id": "comuns-fa-programa",
+   "tipo": "programa",
+   "partidos": [
+    "Comuns-Front Ampli"
+   ],
+   "titulo": "Eleccions generals 29N 2026. Un programa com una casa",
+   "idioma": "ca",
+   "paginas": 135,
+   "fichero": "comuns_fa_programa_29N_2026.pdf",
+   "bytes": 2043033,
+   "sha256": "593f518765aba6ea600cdef60a781ab4c4c3be1338986c28ad0362d350b3b986",
+   "original": "https://comuns.cat/wp-content/uploads/2026/11/Comuns-FA-Programa29N-1.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261124133146/https://comuns.cat/wp-content/uploads/2026/11/Comuns-FA-Programa29N-1.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261124133146id_/https://comuns.cat/wp-content/uploads/2026/11/Comuns-FA-Programa29N-1.pdf",
+   "en_alcance": false,
+   "nota": "Programa propio de la candidatura catalana de Frente Amplio (Comuns-Front Ampli). Fuera del alcance por ahora: sus diputados se cuentan en Frente Amplio, que tiene su propio programa."
+  },
+  {
+   "id": "bildu-programa",
+   "tipo": "programa",
+   "partidos": [
+    "EH Bildu"
+   ],
+   "titulo": "Programa para las elecciones generales del 29N (castellano)",
+   "idioma": "es",
+   "paginas": 30,
+   "fichero": "bildu_programa_29N_2026_cas.pdf",
+   "bytes": 571442,
+   "sha256": "ceb655c9c8ebb036a15fa7829865d6e2d178525eb7db92629d702ac5e8d16047",
+   "original": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261118133935/https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261118133935id_/https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-CAS.pdf",
+   "en_alcance": true
+  },
+  {
+   "id": "bildu-programa-eus",
+   "tipo": "programa",
+   "partidos": [
+    "EH Bildu"
+   ],
+   "titulo": "Hauteskunde orokorretarako programa, 29N (euskara)",
+   "idioma": "eu",
+   "paginas": 30,
+   "fichero": "bildu_programa_29N_2026_eus.pdf",
+   "bytes": 561302,
+   "sha256": "69bce4b5e5bf5f003c4f3d5e3e4558c89483bf182ce021fc3daa56e03509c190",
+   "original": "https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-EUS.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261124074033/https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-EUS.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261124074033id_/https://posibleegin.ehbildu.eus/wp-content/uploads/2026/11/PROGRAMA-EUS.pdf",
+   "en_alcance": false,
+   "nota": "Misma estructura que la versión en castellano; se guarda como contraste."
+  },
+  {
+   "id": "junts-programa",
+   "tipo": "programa",
+   "partidos": [
+    "Junts"
+   ],
+   "titulo": "Programa electoral 29N. Eleccions generals, 29 de novembre de 2026",
+   "idioma": "ca",
+   "paginas": 90,
+   "fichero": "junts_programa_29N_2026.pdf",
+   "bytes": 1342616,
+   "sha256": "2f9649ca2ac8edd0fa403da22def6e54b69f5816919d26f7c43e42032eb5fd42",
+   "original": "https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261201061724/https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261201061724id_/https://www.tualcentre.cat/app/uploads/2026/11/PROGRAMA-ELECTORAL.pdf",
+   "en_alcance": true,
+   "nota": "Solo en catalán, publicado en el sitio de campaña tualcentre.cat, enlazado desde junts.cat."
+  },
+  {
+   "id": "adelante-programa",
+   "tipo": "programa",
+   "partidos": [
+    "Adelante Andalucía"
+   ],
+   "titulo": "Programa completo. Elecciones generales 29·11·2026",
+   "idioma": "es",
+   "paginas": 134,
+   "fichero": "adelante_programa_29N_2026.pdf",
+   "bytes": 1917458,
+   "sha256": "9edf2c74216c3d68319355de782e979307f2bad8b545ea3cffb53c2113065494",
+   "original": "https://programa.adelanteandalucia.org/programa-29n-adelante-andalucia.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261118134119/https://programa.adelanteandalucia.org/programa-29n-adelante-andalucia.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261118134119id_/https://programa.adelanteandalucia.org/programa-29n-adelante-andalucia.pdf",
+   "en_alcance": true,
+   "nota": "Hay además un resumen («Las 29 del 29N») y una versión de lectura fácil, que no se incluyen."
+  },
+  {
+   "id": "compromis-programa",
+   "tipo": "programa",
+   "partidos": [
+    "Compromís"
+   ],
+   "titulo": "Programa electoral de Compromís: Front Valencià",
+   "idioma": "ca",
+   "paginas": 57,
+   "fichero": "compromis_programa_29N_2026.pdf",
+   "bytes": 4503080,
+   "sha256": "b62b06d43821397fbf7d6f65f992e13e44087c9e042808fbbc171b3f83ff212b",
+   "original": "https://compromis.net/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-FRONTVALENCIA.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261124013156/https://compromis.net/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-FRONTVALENCIA.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261124013156id_/https://compromis.net/wp-content/uploads/2026/11/PROGRAMA-ELECTORAL-FRONTVALENCIA.pdf",
+   "en_alcance": true,
+   "nota": "Solo en valenciano. El Internet Archive sirve la captura comprimida (gzip); descomprimida es idéntica al original."
+  },
+  {
+   "id": "bng-programa",
+   "tipo": "programa",
+   "partidos": [
+    "BNG"
+   ],
+   "titulo": "29N. Xerais 2026. Programa electoral",
+   "idioma": "gl",
+   "paginas": 91,
+   "fichero": "bng_programa_29N_2026.pdf",
+   "bytes": 1441156,
+   "sha256": "1ab47bae90bd6de4be2cd42e1999c635757359ef9789a6c402ba7d64d9530432",
+   "original": "https://www.bng.gal/media/bnggaliza/files/2026/11/12/26_bng_xerais_documentos_programa_electoral.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261119195118/https://www.bng.gal/media/bnggaliza/files/2026/11/12/26_bng_xerais_documentos_programa_electoral.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261119195118id_/https://www.bng.gal/media/bnggaliza/files/2026/11/12/26_bng_xerais_documentos_programa_electoral.pdf",
+   "en_alcance": true
+  },
+  {
+   "id": "bng-programa-xustiza",
+   "tipo": "programa",
+   "partidos": [
+    "BNG"
+   ],
+   "titulo": "29N. Xerais 2026. Programa electoral. Anexo Xustiza",
+   "idioma": "gl",
+   "paginas": 3,
+   "fichero": "bng_programa_29N_2026_xustiza.pdf",
+   "bytes": 543375,
+   "sha256": "33c6b3ca81c0ac5edc7e5adaee36d7762f96cf3bba5b75f1a193e6e9f0b6b0d9",
+   "original": "https://www.bng.gal/media/bnggaliza/files/2026/11/20/26_bng_xerais_documentos_programa_electoral_xustiza.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261125222043/https://www.bng.gal/media/bnggaliza/files/2026/11/20/26_bng_xerais_documentos_programa_electoral_xustiza.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261125222043id_/https://www.bng.gal/media/bnggaliza/files/2026/11/20/26_bng_xerais_documentos_programa_electoral_xustiza.pdf",
+   "en_alcance": true,
+   "nota": "Anexo del programa electoral, publicado el 20/11/2026."
+  },
+  {
+   "id": "bng-programa-vivenda",
+   "tipo": "programa",
+   "partidos": [
+    "BNG"
+   ],
+   "titulo": "29N. Xerais 2026. A vivenda é un dereito: propostas do BNG",
+   "idioma": "gl",
+   "paginas": 18,
+   "fichero": "bng_programa_29N_2026_vivenda.pdf",
+   "bytes": 254854,
+   "sha256": "f7783c49ee8aaaaabbcd27a900db4eaf99955faae8cade8255fc7d5fb277cec9",
+   "original": "https://www.bng.gal/media/bnggaliza/files/2026/11/21/26_bng_xerais_documentos_vivenda.pdf",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261201061729/https://www.bng.gal/media/bnggaliza/files/2026/11/21/26_bng_xerais_documentos_vivenda.pdf",
+   "archivo_crudo": "https://web.archive.org/web/20261201061729id_/https://www.bng.gal/media/bnggaliza/files/2026/11/21/26_bng_xerais_documentos_vivenda.pdf",
+   "en_alcance": true,
+   "nota": "Documento de propuestas de vivienda de la campaña, publicado el 21/11/2026."
+  },
+  {
+   "id": "pnv-programa",
+   "tipo": "programa",
+   "partidos": [
+    "EAJ-PNV"
+   ],
+   "titulo": "Programa elecciones generales 2026",
+   "idioma": "es",
+   "paginas": 43,
+   "fichero": "pnv_programa_29N_2026.pdf",
+   "bytes": 509986,
+   "sha256": "5af7a5b6f67c26bad87ef6c3ca01ae38aa1f1d7d9029efb32fc52482de0c1314",
+   "original": "https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261130042604/https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n",
+   "archivo_crudo": "https://web.archive.org/web/20261130042604id_/https://www.eaj-pnv.eus/es/adjuntos-documentos/21765/pdf/programa-electoral-29n",
+   "en_alcance": true
+  },
+  {
+   "id": "pnv-programa-eu",
+   "tipo": "programa",
+   "partidos": [
+    "EAJ-PNV"
+   ],
+   "titulo": "Hauteskunde orokorren programa 2026",
+   "idioma": "eu",
+   "paginas": 43,
+   "fichero": "pnv_programa_29N_2026_eu.pdf",
+   "bytes": 505320,
+   "sha256": "ffb73272dd7648e5d43afcd9e699e6351dfb573945245b72e0cdb512303dc55b",
+   "original": "https://www.eaj-pnv.eus/eu/adjuntos-agiriak/21765/pdf/hauteskunde-programa-a29",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261112152342/https://www.eaj-pnv.eus/eu/adjuntos-agiriak/21765/pdf/hauteskunde-programa-a29",
+   "archivo_crudo": "https://web.archive.org/web/20261112152342id_/https://www.eaj-pnv.eus/eu/adjuntos-agiriak/21765/pdf/hauteskunde-programa-a29",
+   "en_alcance": false,
+   "nota": "Versión en euskera del mismo programa; se guarda como contraste."
+  },
+  {
+   "id": "cc-programa",
+   "tipo": "programa",
+   "partidos": [
+    "CC"
+   ],
+   "titulo": "Defiende Canarias. Bases del programa electoral de Coalición Canaria y Municipalistas Primero Canarias",
+   "idioma": "es",
+   "paginas": 23,
+   "fichero": "cc_bases_programa_29N_2026.pdf",
+   "bytes": 69215587,
+   "sha256": "3c40c0a6e38d8dd80ae1061d94b614f4e3f1b6492ec8c801834fb497f337044e",
+   "original": "https://coalicioncanaria.org/wp-content/uploads/2026/11/CCA-26-Programa_Electoral-29NOV.pdf",
+   "original_estado": "disponible",
+   "archivo": null,
+   "archivo_crudo": null,
+   "en_alcance": true,
+   "nota": "El propio documento se titula «Bases del programa electoral»; no hay versión más extensa. Pesa 69 MB y el Internet Archive no logró capturarlo (error 520 en dos intentos el 01/12/2026): se guarda el original con su huella."
+  },
+  {
+   "id": "upnpp-compromisos",
+   "tipo": "programa",
+   "partidos": [
+    "UPN-PP"
+   ],
+   "titulo": "Compromisos de la coalición UPN-PP (web de la candidatura)",
+   "idioma": "es",
+   "paginas": null,
+   "formato": "html",
+   "fichero": "upnpp_compromisos_29N_2026.html",
+   "bytes": 179942,
+   "sha256": "c30536d2c795455d484a261442082c8ed8f12022472e0ee0c6ee1d48e43d0be9",
+   "original": "https://upn-pp.es/#compromisos",
+   "original_estado": "disponible",
+   "archivo": "https://web.archive.org/web/20261201062241/https://upn-pp.es/",
+   "archivo_crudo": "https://web.archive.org/web/20261201062241id_/https://upn-pp.es/",
+   "en_alcance": true,
+   "nota": "La coalición no publicó programa en PDF: sus compromisos están en la sección «Compromisos» de su web. Se guarda la página entera capturada el 01/12/2026 (la captura del 09/11 aún no los tenía). La web puede cambiar: la huella es la de esa captura."
+  }
+ ],
+ "no_encontrados": [
+  {
+   "que": "Manifiesto del PSC para el 29N",
+   "detalle": "Según la prensa (17/11/2026) el PSC presentó un manifiesto propio que complementa el programa del PSOE, con el que concurre en candidatura. socialistes.cat rechaza las descargas automáticas y no hay copia en el Internet Archive."
+  }
+ ]
+}
