@@ -1,8 +1,16 @@
 // Cuentas en limpio: página «Promesas». Pinta la lista de documentos de partida desde datos/documentos.json.
 "use strict";
 
+// Legislatura que se muestra (?leg=XVI; sin nada, la XV). Cada una tiene sus ficheros: datos/promesas<sufijo>.json,
+// datos/documentos<sufijo>.json y datos/promesas<sufijo>.csv. Los hechos y los datos oficiales solo existen, por ahora, para la XV.
+const LEGS = {
+  XV: { id: "XV", sufijo: "", elecciones: "23 de julio de 2023", catalogo: "codigo/promesas/documentos.json", hechos: true },
+  XVI: { id: "XVI", sufijo: "-xvi", elecciones: "29 de noviembre de 2026", catalogo: "codigo/promesas/leg16/documentos.json", hechos: false },
+};
+const LEG = LEGS[new URLSearchParams(location.search).get("leg")] || LEGS.XV;
+
 const TIPOS = [
-  ["programa", "Programas electorales del 23 de julio de 2023"],
+  ["programa", `Programas electorales del ${LEG.elecciones}`],
   ["coalicion", "Acuerdo de coalición del Gobierno"],
   ["investidura", "Acuerdos de investidura"],
 ];
@@ -44,7 +52,7 @@ async function arrancar() {
   const c = document.getElementById("lista-documentos");
   let datos;
   try {
-    datos = await fetch("datos/documentos.json").then((r) => r.json());
+    datos = await fetch(`datos/documentos${LEG.sufijo}.json`).then((r) => r.json());
   } catch {
     c.textContent = "No se ha podido cargar la lista de documentos.";
     return;
@@ -77,6 +85,18 @@ async function arrancar() {
   const gm = datos.grupo_mixto;
   const m = document.getElementById("grupo-mixto");
   m.textContent = "";
+  if (!gm && datos.escrutinio) {
+    // Legislatura recién elegida: qué candidaturas tienen diputados, según el escrutinio (aún sin grupos formados).
+    const e = datos.escrutinio;
+    nuevo("p", {}, m).appendChild(nuevo("strong", { textContent: "Quién entra. " }));
+    m.firstChild.appendChild(document.createTextNode(`Las candidaturas que obtuvieron diputados y, entre paréntesis, cuántos. ${e.aviso}`));
+    nuevo("p", { textContent: e.candidaturas.map(([c, n]) => `${c} (${n})`).join(" · ") }, m);
+    const fe = nuevo("p", { className: "fuente-grafico", textContent: "Fuente: " }, m);
+    enlace(e.url, e.fuente, fe);
+    fe.appendChild(document.createTextNode(". "));
+    nuevo("span", { className: "etiqueta-tipo dato", textContent: ETIQUETA_TIPO.dato }, fe);
+  }
+  if (gm) {
   nuevo("p", {}, m).appendChild(nuevo("strong", { textContent: "El Grupo Mixto. " }));
   m.firstChild.appendChild(document.createTextNode(`Reúne a los diputados de partidos que no llegan a formar grupo propio. ${gm.inicio} Después pasaron a él diputados elegidos en otras listas:`));
   const ulm = nuevo("ul", {}, m);
@@ -86,12 +106,13 @@ async function arrancar() {
   enlace(gm.url, gm.fuente, fm);
   fm.appendChild(document.createTextNode(". "));
   nuevo("span", { className: "etiqueta-tipo dato", textContent: ETIQUETA_TIPO.dato }, fm);
+  }
 
   const f = document.getElementById("documentos-fuente");
   f.textContent = `Fuente: la web de cada partido (o el medio que se indica, cuando el partido no lo publicó) y su captura en el Internet Archive. Direcciones, estado y huellas comprobados el ${fecha(datos.comprobado)}. `;
   nuevo("span", { className: "etiqueta-tipo dato", textContent: ETIQUETA_TIPO.dato }, f);
   f.appendChild(document.createTextNode(" "));
-  enlace("https://github.com/cuentasenlimpio/cuentasenlimpio.es/blob/main/codigo/promesas/documentos.json", "Catálogo completo (JSON)", f);
+  enlace(`https://github.com/cuentasenlimpio/cuentasenlimpio.es/blob/main/${LEG.catalogo}`, "Catálogo completo (JSON)", f);
   f.appendChild(document.createTextNode("."));
 }
 
@@ -111,7 +132,28 @@ function pintarRespuesta(datos) {
   p.textContent = "";
   const b = document.createElement("strong");
   b.textContent = `${numero(distintas, 0)} promesas`;
-  p.append(b, ` en ${datos.documentos.length} documentos: los programas electorales del 23 de julio de 2023, el acuerdo de coalición y los acuerdos de investidura. Cada una, con su cita literal y la página donde está.`);
+  p.append(b, LEG.id === "XV"
+    ? ` en ${datos.documentos.length} documentos: los programas electorales del 23 de julio de 2023, el acuerdo de coalición y los acuerdos de investidura. Cada una, con su cita literal y la página donde está.`
+    : ` en los programas electorales del 29 de noviembre de 2026 de las ${datos.documentos.filter((d) => d.tipo === "programa").map((d) => d.partidos.join()).filter((x, i, a) => a.indexOf(x) === i).length} candidaturas que sacaron diputados. Cada una, con su cita literal y la página donde está.`);
+}
+
+// Bloques de la lista: «Gobierno» y «Demás partidos» cuando ya hay Gobierno; si no (legislatura recién elegida), uno solo.
+const hayGobierno = (datos) => datos.documentos.some((d) => d.gobierno);
+const bloques = (datos) => (hayGobierno(datos) ? [[true, "Gobierno"], [false, "Demás partidos"]] : [[false, "Candidaturas"]]);
+
+// Cabecera de la página según la legislatura: selector, pregunta y aviso.
+function pintarCabecera() {
+  for (const a of document.querySelectorAll("[data-leg]")) if (a.dataset.leg === LEG.id) a.setAttribute("aria-current", "page");
+  if (LEG.id === "XV") return;
+  document.title = document.title.replace(/^[^·|–-]*/, "Promesas de la XVI Legislatura ");
+  document.getElementById("pregunta").textContent = "¿Qué se prometió el 29 de noviembre de 2026?";
+  const b = document.getElementById("borrador");
+  b.textContent = "";
+  b.appendChild(nuevo("strong", { textContent: "Recién empezada. " }));
+  b.appendChild(document.createTextNode("La XVI Legislatura nace con las elecciones del 29 de noviembre de 2026 y las Cortes se constituyen el 23 de diciembre. De momento están los programas; el acuerdo de Gobierno y los de investidura se añadirán cuando se firmen, y los hechos (votaciones, Consejo de Ministros, BOE, datos), según vayan pasando. Mismo método que en la XV."));
+  // El método describe la XV; en la XVI se dice antes qué entra en ella.
+  const h = document.querySelector("#que h3");
+  if (h) h.after(nuevo("p", { className: "nota-mixto", textContent: "En la XVI Legislatura entran, por ahora, los programas electorales del 29 de noviembre de 2026 de las 13 candidaturas que obtuvieron diputados según el escrutinio (lista y cifras en «Los documentos, uno por uno»). El acuerdo de Gobierno y los de investidura entrarán cuando se firmen. Lo que sigue describe la XV, con la que empezamos; las reglas son las mismas." }));
 }
 
 function pintarRecuento(datos) {
@@ -123,9 +165,9 @@ function pintarRecuento(datos) {
     if (num) th.className = "num";
   }
   const cuerpo = nuevo("tbody", {}, t);
-  for (const bloque of [true, false]) {
+  for (const [bloque, nombreBloque] of bloques(datos)) {
     const fila = nuevo("tr", {}, cuerpo);
-    nuevo("th", { textContent: bloque ? "Gobierno" : "Demás partidos", scope: "colgroup", colSpan: 4 + DESCARTES.length }, fila);
+    nuevo("th", { textContent: nombreBloque, scope: "colgroup", colSpan: 4 + DESCARTES.length }, fila);
     for (const d of datos.documentos.filter((x) => x.gobierno === bloque).sort(ordenAlfabetico)) {
       const tr = nuevo("tr", {}, cuerpo);
       nuevo("td", { textContent: docNombre(d) }, tr);
@@ -135,7 +177,7 @@ function pintarRecuento(datos) {
     }
   }
   const f = document.getElementById("recuento-fuente");
-  f.textContent = "Fuente: elaboración propia a partir de los 17 documentos de la lista de abajo. «Frases» no cuenta los títulos; una frase puede contener más de una promesa. ";
+  f.textContent = `Fuente: elaboración propia a partir de los ${datos.documentos.length} documentos de la lista de abajo.` + " «Frases» no cuenta los títulos; una frase puede contener más de una promesa. ";
   nuevo("span", { className: "etiqueta-tipo lectura", textContent: ETIQUETA_TIPO.lectura }, f);
   f.appendChild(document.createTextNode(` Clasificación doble e independiente, con un ${numero(100 * datos.fiabilidad.acuerdo, 1)} % de acuerdo; los ${numero(datos.fiabilidad.desacuerdos, 0)} desacuerdos, arbitrados (ver «Quién clasifica y cómo se comprueba»).`));
 }
@@ -333,9 +375,9 @@ async function arrancarPromesas() {
   const resumen = document.getElementById("promesas-resumen");
   let datos, hechos, dp;
   try {
-    [datos, hechos, dp] = await Promise.all([fetch("datos/promesas.json").then((r) => r.json()),
-      fetch("datos/hechos.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
-      fetch("datos/datos_promesas.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+    [datos, hechos, dp] = await Promise.all([fetch(`datos/promesas${LEG.sufijo}.json`).then((r) => r.json()),
+      LEG.hechos ? fetch("datos/hechos.json").then((r) => (r.ok ? r.json() : null)).catch(() => null) : null,
+      LEG.hechos ? fetch("datos/datos_promesas.json").then((r) => (r.ok ? r.json() : null)).catch(() => null) : null]);
   } catch {
     resumen.textContent = "No se han podido cargar las promesas.";
     return;
@@ -358,7 +400,7 @@ async function arrancarPromesas() {
   resumen.hidden = true;  // la respuesta de arriba ya lo dice
 
   const sel = document.getElementById("p-doc");
-  for (const [bloque, nombre] of [[true, "Gobierno"], [false, "Demás partidos"]]) {
+  for (const [bloque, nombre] of bloques(datos)) {
     const g = nuevo("optgroup", { label: nombre }, sel);
     for (const d of datos.documentos.filter((x) => x.gobierno === bloque).sort(ordenAlfabetico)) nuevo("option", { value: d.id, textContent: docNombre(d) }, g);
   }
@@ -464,6 +506,11 @@ async function arrancarPromesas() {
     clearTimeout(espera);
     espera = setTimeout(() => { estado.texto = ev.target.value; estado.vistas = POR_PAGINA; pintar(); }, 200);
   });
+  if (!hayGobierno(datos)) {
+    // Sin Gobierno todavía: no hay bloques que separar.
+    document.getElementById("p-quien").hidden = true;
+    document.getElementById("p-ayuda").textContent = "Todavía no hay Gobierno: se forma con la investidura, después de que se constituyan las Cortes. Hasta entonces todas las candidaturas van juntas, por orden alfabético; cuando haya Gobierno, sus promesas se mostrarán aparte. La etiqueta en negrita es nuestra; lo que vale es la cita literal.";
+  }
   for (const b of document.querySelectorAll("[data-quien]")) {
     b.addEventListener("click", () => {
       estado.quien = b.dataset.quien; estado.vistas = POR_PAGINA;
@@ -490,6 +537,7 @@ async function arrancarPromesas() {
     for (const [k, campo] of Object.entries(CLAVES)) if (estado[campo]) u.set(k, estado[campo]);
     if (estado.repes) u.set("repes", "1");
     quitar.hidden = ![...u.keys()].length;
+    if (LEG.id !== "XV") u.set("leg", LEG.id);  // la legislatura no es un filtro: se conserva al quitarlos
     try { history.replaceState(null, "", `${location.pathname}${u.toString() ? `?${u}` : ""}${location.hash}`); } catch { /* sin historial */ }
   };
   const pintarBase = pintar;
@@ -515,7 +563,7 @@ async function arrancarPromesas() {
   f.textContent = "Fuente: los documentos de cada partido (lista y enlaces más abajo); la cita y la página son del documento; «ver en el documento» abre su copia del Internet Archive en esa página. La etiqueta, el verbo y las notas son nuestros. ";
   nuevo("span", { className: "etiqueta-tipo lectura", textContent: ETIQUETA_TIPO.lectura }, f);
   f.appendChild(document.createTextNode(" "));
-  enlace("datos/promesas.csv", "Todas las promesas en CSV", f);
+  enlace(`datos/promesas${LEG.sufijo}.csv`, "Todas las promesas en CSV", f);
   f.appendChild(document.createTextNode("."));
   pintarRecuento(datos);
   pintarRespuesta(datos);
@@ -557,5 +605,6 @@ async function arrancarPromesas() {
   }
 }
 
+pintarCabecera();
 arrancar();
 arrancarPromesas();

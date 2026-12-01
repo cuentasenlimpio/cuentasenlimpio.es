@@ -3673,17 +3673,19 @@ def inyectar(ruta, valores):
 DOCS_GOBIERNO = {"psoe-programa", "sumar-programa", "coalicion-psoe-sumar"}
 
 
-def construir_promesas(documentos):
-    carpeta = CODIGO / "promesas" / "extraccion"
+def construir_promesas(documentos, carpeta=None, sufijo=""):
+    """web/datos/promesas<sufijo>.json y .csv de una legislatura (XV sin sufijo; XVI «-xvi»). En una legislatura recién
+    elegida aún no hay Gobierno: ningún documento lleva «gobierno» hasta que haya acuerdo de coalición o investidura."""
+    carpeta = carpeta or CODIGO / "promesas" / "extraccion"
     if not carpeta.exists():
-        print("Promesas: no hay extracción en esta copia; no se genera datos/promesas.json")
+        print(f"Promesas {documentos['legislatura']}: no hay extracción en esta copia; no se genera datos/promesas{sufijo}.json")
         return
     docs, filas = [], []
     for d in documentos["documentos"]:
         if not d["en_alcance"]:
             continue
         r = json.loads((carpeta / ("bildu_resultado.json" if d["id"] == "bildu-compromiso" else f"{d['id']}_resultado.json")).read_text())
-        gobierno = d["id"] in DOCS_GOBIERNO or d["tipo"] in ("coalicion", "investidura")
+        gobierno = (d["id"] in DOCS_GOBIERNO and not sufijo) or d["tipo"] in ("coalicion", "investidura")
         docs.append({k: d[k] for k in ("id", "tipo", "partidos", "titulo", "idioma", "paginas", "original", "archivo", "archivo_crudo", "sha256")}
                     | {"gobierno": gobierno, "frases": sum(v for k, v in r["cuenta_frases"].items() if k != "titulo"),
                        "cuenta_frases": {k: v for k, v in r["cuenta_frases"].items() if k != "titulo"},
@@ -3713,19 +3715,21 @@ def construir_promesas(documentos):
     print(f"Promesas: {unidas} palabras partidas por la extracción, unidas")
     fiab = json.loads((carpeta / "fiabilidad.json").read_text())
     salida = {"fiabilidad": fiab,
-              "clases": json.loads((carpeta / ("bildu_resultado.json")).read_text())["clases"], "documentos": docs, "promesas": filas}
-    (WEB / "datos" / "promesas.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")))
-    # Resumen ligero para la portada (promesas.json pesa varios MB).
-    resumen = {"documentos": len(docs), "distintas": sum(d["distintas"] for d in docs), "legislatura": documentos["legislatura"]}
-    (WEB / "datos" / "promesas-resumen.json").write_text(json.dumps(resumen, ensure_ascii=False, separators=(",", ":")))
+              "clases": json.loads(next(carpeta.glob("*_resultado.json")).read_text())["clases"], "documentos": docs, "promesas": filas,
+              "legislatura": documentos["legislatura"]}
+    (WEB / "datos" / f"promesas{sufijo}.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")))
+    if not sufijo:
+        # Resumen ligero para la portada (promesas.json pesa varios MB). La portada sigue con la XV.
+        resumen = {"documentos": len(docs), "distintas": sum(d["distintas"] for d in docs), "legislatura": documentos["legislatura"]}
+        (WEB / "datos" / "promesas-resumen.json").write_text(json.dumps(resumen, ensure_ascii=False, separators=(",", ":")))
     nombre = {d["id"]: d for d in docs}
-    with open(WEB / "datos" / "promesas.csv", "w", newline="") as f:
+    with open(WEB / "datos" / f"promesas{sufijo}.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["documento", "partidos", "id", "página", "etiqueta (nuestra)", "verbo literal", "cita literal",
                     "frase que abre la lista", "nota", "repite (id)"])
         for x in filas:
             w.writerow([nombre[x["d"]]["titulo"], " – ".join(nombre[x["d"]]["partidos"]), x["id"], x["p"], x["e"], x["v"], x["c"], x["x"], x["n"], x["r"]])
-    print(f"Promesas: {len(filas)} de {len(docs)} documentos; web/datos/promesas.json y promesas.csv escritos")
+    print(f"Promesas {documentos['legislatura']}: {len(filas)} de {len(docs)} documentos; web/datos/promesas{sufijo}.json y .csv escritos")
 
 
 # ---- Paso «Dato» de las promesas (desde el 21/10/2026): series oficiales de las metas medibles ----
@@ -4168,6 +4172,10 @@ def main():
     documentos = json.loads((CODIGO / "promesas" / "documentos.json").read_text())
     (WEB / "datos" / "documentos.json").write_text(json.dumps(documentos, ensure_ascii=False, separators=(",", ":")))
     construir_promesas(documentos)
+    # XVI Legislatura (elecciones del 29/11/2026): su catálogo y su extracción, en ficheros aparte.
+    documentos16 = json.loads((CODIGO / "promesas" / "leg16" / "documentos.json").read_text())
+    (WEB / "datos" / "documentos-xvi.json").write_text(json.dumps(documentos16, ensure_ascii=False, separators=(",", ":")))
+    construir_promesas(documentos16, CODIGO / "promesas" / "leg16" / "extraccion", "-xvi")
     construir_hechos({"normas": CODIGO / "promesas" / "extraccion" / "hechos",
                       "iniciativas": CODIGO / "promesas" / "extraccion" / "hechos_iniciativas",
                       "decretos": CODIGO / "promesas" / "extraccion" / "hechos_decretos"})

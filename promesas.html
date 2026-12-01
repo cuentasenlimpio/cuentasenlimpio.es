@@ -9,9 +9,9 @@
   <title>Promesas · Cuentas en limpio</title>
   <meta name="description" content="Cómo seguimos las promesas electorales: el texto literal de cada promesa y los hechos documentados que vinieron después, sin veredicto.">
   <script src="tema.js?v=1988194cbb"></script>
-  <link rel="stylesheet" href="estilo.css?v=634b227d38">
+  <link rel="stylesheet" href="estilo.css?v=20d46ffb1c">
   <script src="comun.js?v=64e5751b5d" defer></script>
-  <script src="promesas.js?v=56a8f1dc78" defer></script>
+  <script src="promesas.js?v=682fab4b8b" defer></script>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -34,17 +34,22 @@
   </header>
 
   <main>
-    <h1 class="pregunta">¿Qué se prometió en 2023?</h1>
+    <nav class="selector selector-pequeno" aria-label="Legislatura">
+      <span class="selector-etiqueta">Legislatura:</span>
+      <a href="promesas.html" data-leg="XV">XV (2023–2026)</a>
+      <a href="promesas.html?leg=XVI" data-leg="XVI">XVI (elecciones del 29N de 2026)</a>
+    </nav>
+    <h1 class="pregunta" id="pregunta">¿Qué se prometió en 2023?</h1>
     <p class="respuesta" id="respuesta">Las promesas de los programas electorales, el acuerdo de coalición y los acuerdos de investidura de la XV Legislatura, con su cita literal.</p>
     <p class="contabilidad">Para cada promesa electoral, el texto literal de quien la hizo. Y, al lado, lo que pasó después: si se pactó, si el Gobierno la aprobó, cómo se votó, si llegó al BOE y qué dicen los datos. No decimos si una promesa se cumplió: ponemos la promesa y los hechos, y cada cual saca su conclusión. <a href="#metodo">Cómo lo hacemos →</a></p>
-    <p class="borrador"><strong>Primera versión.</strong> Ya están las promesas de los 17 documentos de la XV Legislatura, la actual, que empezó en agosto de 2023. Y lo que se hizo después: planes del Gobierno, Consejo de Ministros, votaciones, normas del BOE y datos oficiales.</p>
+    <p class="borrador" id="borrador"><strong>Primera versión.</strong> Ya están las promesas de los 17 documentos de la XV Legislatura, la actual, que empezó en agosto de 2023. Y lo que se hizo después: planes del Gobierno, Consejo de Ministros, votaciones, normas del BOE y datos oficiales.</p>
 
     <section id="buscador" aria-labelledby="buscador-titulo">
       <h2 id="buscador-titulo">Las promesas</h2>
       <p id="promesas-resumen" class="promesas-resumen">Cargando las promesas…</p>
       <div class="filtros filtros-promesas" role="search">
         <label class="filtro filtro-texto">Buscar <input type="search" id="p-texto" placeholder="vivienda, IVA, pensiones…" autocomplete="off"></label>
-        <div class="selector" role="group" aria-label="De quién">
+        <div class="selector" role="group" aria-label="De quién" id="p-quien">
           <button type="button" data-quien="" aria-pressed="true">Todas</button>
           <button type="button" data-quien="gobierno" aria-pressed="false">Gobierno</button>
           <button type="button" data-quien="otros" aria-pressed="false">Demás partidos</button>
@@ -54,7 +59,7 @@
         <label class="filtro">Meta en cifras <select id="p-dato"><option value="">Cualquiera</option><option value="meta">Promesas con una meta en cifras</option><option value="con">Con dato oficial que la mide</option><option value="sin">Sin dato oficial que la mida</option></select></label>
         <label class="filtro filtro-casilla"><input type="checkbox" id="p-repes"> Mostrar también las promesas repetidas dentro de un mismo documento</label>
       </div>
-      <p class="ayuda-grafico">«Gobierno» reúne lo que prometieron los partidos que lo formaron (los programas de PSOE y Sumar y su acuerdo de coalición) y lo que el PSOE pactó en los acuerdos de investidura. Dentro de cada bloque, los documentos van por orden alfabético. La etiqueta en negrita es nuestra; lo que vale es la cita literal.</p>
+      <p class="ayuda-grafico" id="p-ayuda">«Gobierno» reúne lo que prometieron los partidos que lo formaron (los programas de PSOE y Sumar y su acuerdo de coalición) y lo que el PSOE pactó en los acuerdos de investidura. Dentro de cada bloque, los documentos van por orden alfabético. La etiqueta en negrita es nuestra; lo que vale es la cita literal.</p>
       <p class="promesas-cuenta"><span id="promesas-cuenta" aria-live="polite"></span> <button type="button" class="boton-texto" id="p-quitar" hidden>Quitar filtros</button></p>
       <ol class="promesas" id="promesas-lista"></ol>
       <button type="button" class="mas" id="promesas-mas" hidden>Mostrar más</button>
