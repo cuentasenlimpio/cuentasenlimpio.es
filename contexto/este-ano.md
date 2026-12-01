@@ -6,30 +6,30 @@ Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). 
 
 Datos provisionales y acumulados desde enero del año en curso, frente a los mismos meses del año anterior. Solo son comparables mes con mes: cada mes trae pagos e ingresos que no se repiten igual.
 
-## Saldo acumulado (Estado, comunidades autónomas y Seguridad Social (sin ayuntamientos)), enero–agosto
+## Saldo acumulado (Estado, comunidades autónomas y Seguridad Social (sin ayuntamientos)), enero–septiembre
 
 | Concepto | 2026 (M€) | 2025 (M€) |
 |---|---|---|
-| ingresos | 461.898 | 425.053 |
-| gastos | 493.081 | 454.205 |
-| intereses | 29.088 | 26.486 |
-| saldo | -31.183 | -29.152 |
-| saldo (% del PIB) | -1,75 | -1,72 |
+| ingresos | 531.701 | 489.466 |
+| gastos | 553.513 | 510.690 |
+| intereses | 32.778 | 29.794 |
+| saldo | -21.812 | -21.224 |
+| saldo (% del PIB) | -1,22 | -1,26 |
 
-Fuente: IGAE, contabilidad nacional mensual (actualizada el 30/10/2026). Faltan los ayuntamientos.
+Fuente: IGAE, contabilidad nacional mensual (actualizada el 30/11/2026). Faltan los ayuntamientos.
 
-## Recaudación tributaria acumulada, enero–septiembre de 2026
+## Recaudación tributaria acumulada, enero–octubre de 2026
 
 Ingresos tributarios que gestiona la Agencia Tributaria, incluida la parte que va a comunidades y ayuntamientos; sin cotizaciones sociales ni haciendas forales; criterio de caja.
 
 | Impuesto | 2026 (M€) | 2025 (M€) |
 |---|---|---|
-| Impuesto sobre la renta (IRPF) | 118.068 | 104.957 |
-| IVA | 81.181 | 75.090 |
-| Impuesto de sociedades | 18.877 | 15.004 |
-| Impuestos especiales (carburantes, tabaco, alcohol, electricidad…) | 15.718 | 17.172 |
-| Impuesto sobre la renta de no residentes | 4.453 | 3.794 |
-| Resto de impuestos y tasas | 10.030 | 9.731 |
-| Total | 248.326 | 225.747 |
+| Impuesto sobre la renta (IRPF) | 135.037 | 119.781 |
+| IVA | 96.268 | 88.879 |
+| Impuesto de sociedades | 42.553 | 36.082 |
+| Impuestos especiales (carburantes, tabaco, alcohol, electricidad…) | 17.455 | 19.244 |
+| Impuesto sobre la renta de no residentes | 5.046 | 4.213 |
+| Resto de impuestos y tasas | 10.765 | 10.370 |
+| Total | 307.124 | 278.570 |
 
 Fuente: Agencia Tributaria, informe mensual de recaudación tributaria. No coincide con los impuestos en contabilidad nacional de cuentas.md e ingresos.md (otro criterio y otro ámbito).

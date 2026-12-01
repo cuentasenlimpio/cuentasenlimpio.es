@@ -23,7 +23,8 @@ import xml.etree.ElementTree as ET
 AQUI = pathlib.Path(os.environ.get("CUENTAS_DATOS") or pathlib.Path(__file__).resolve().parent)
 DIR = AQUI / "hechos"
 INICIO = dt.date(2023, 8, 17)  # sesión constitutiva de la XV Legislatura
-AGENTE = {"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}
+# congreso.es (Akamai) da 403 desde el 27/11/2026 a las peticiones sin Accept-Language
+AGENTE = {"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}
 CONGRESO = "https://www.congreso.es"
 
 

@@ -42,7 +42,7 @@ Avales: saldo vivo de los avales concedidos por el Estado (Banco de España, Bol
 | 2024 | 124.088 | 7,8 |
 | 2025 | 102.717 | 6,1 |
 
-Último dato (septiembre de 2026): 92.763 M€; programas de la UE 41.101, líneas COVID del ICO 18.466, otras administraciones 28.721, entidades de crédito 0.
+Último dato (octubre de 2026): 88.001 M€; programas de la UE 40.282, líneas COVID del ICO 14.506, otras administraciones 28.721, entidades de crédito 0.
 
 ## Avales por destino (millones de euros, diciembre)
 

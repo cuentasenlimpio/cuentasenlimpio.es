@@ -237,31 +237,31 @@ Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). 
 
 Datos provisionales y acumulados desde enero del año en curso, frente a los mismos meses del año anterior. Solo son comparables mes con mes: cada mes trae pagos e ingresos que no se repiten igual.
 
-## Saldo acumulado (Estado, comunidades autónomas y Seguridad Social (sin ayuntamientos)), enero–agosto
+## Saldo acumulado (Estado, comunidades autónomas y Seguridad Social (sin ayuntamientos)), enero–septiembre
 
 | Concepto | 2026 (M€) | 2025 (M€) |
 |---|---|---|
-| ingresos | 461.898 | 425.053 |
-| gastos | 493.081 | 454.205 |
-| intereses | 29.088 | 26.486 |
-| saldo | -31.183 | -29.152 |
-| saldo (% del PIB) | -1,75 | -1,72 |
+| ingresos | 531.701 | 489.466 |
+| gastos | 553.513 | 510.690 |
+| intereses | 32.778 | 29.794 |
+| saldo | -21.812 | -21.224 |
+| saldo (% del PIB) | -1,22 | -1,26 |
 
-Fuente: IGAE, contabilidad nacional mensual (actualizada el 30/10/2026). Faltan los ayuntamientos.
+Fuente: IGAE, contabilidad nacional mensual (actualizada el 30/11/2026). Faltan los ayuntamientos.
 
-## Recaudación tributaria acumulada, enero–septiembre de 2026
+## Recaudación tributaria acumulada, enero–octubre de 2026
 
 Ingresos tributarios que gestiona la Agencia Tributaria, incluida la parte que va a comunidades y ayuntamientos; sin cotizaciones sociales ni haciendas forales; criterio de caja.
 
 | Impuesto | 2026 (M€) | 2025 (M€) |
 |---|---|---|
-| Impuesto sobre la renta (IRPF) | 118.068 | 104.957 |
-| IVA | 81.181 | 75.090 |
-| Impuesto de sociedades | 18.877 | 15.004 |
-| Impuestos especiales (carburantes, tabaco, alcohol, electricidad…) | 15.718 | 17.172 |
-| Impuesto sobre la renta de no residentes | 4.453 | 3.794 |
-| Resto de impuestos y tasas | 10.030 | 9.731 |
-| Total | 248.326 | 225.747 |
+| Impuesto sobre la renta (IRPF) | 135.037 | 119.781 |
+| IVA | 96.268 | 88.879 |
+| Impuesto de sociedades | 42.553 | 36.082 |
+| Impuestos especiales (carburantes, tabaco, alcohol, electricidad…) | 17.455 | 19.244 |
+| Impuesto sobre la renta de no residentes | 5.046 | 4.213 |
+| Resto de impuestos y tasas | 10.765 | 10.370 |
+| Total | 307.124 | 278.570 |
 
 Fuente: Agencia Tributaria, informe mensual de recaudación tributaria. No coincide con los impuestos en contabilidad nacional de cuentas.md e ingresos.md (otro criterio y otro ámbito).
 
@@ -301,19 +301,19 @@ En millones de euros, 2025: cotizaciones 212.754, transferencias 48.727, prestac
 
 El saldo sin transferencias no es «lo que les falta a las pensiones»: parte de esas transferencias paga gastos que la ley atribuye al Estado (por ejemplo, los complementos a mínimos). Desde 2017 el Estado también presta dinero a la Seguridad Social; los préstamos no son ingresos.
 
-## En lo que va de año: enero a septiembre de 2026 frente a los mismos meses de 2025 (contabilidad presupuestaria, millones de euros)
+## En lo que va de año: enero a octubre de 2026 frente a los mismos meses de 2025 (contabilidad presupuestaria, millones de euros)
 
 | Partida | 2026 | 2025 | Variación % |
 |---|---|---|---|
-| Cotizaciones | 142.004 | 132.085 | 7,5 |
-| de ellas, Mecanismo de Equidad Intergeneracional | 4.587 | 3.658 | 25,4 |
-| Transferencias del Estado | 42.904 | 38.927 | 10,2 |
-| Ingresos no financieros | 190.655 | 176.960 | 7,7 |
-| Pensiones contributivas | 137.719 | 129.932 | 6,0 |
-| de ellas, jubilación | 101.663 | 95.738 | 6,2 |
-| Bajas por enfermedad (incapacidad temporal) | 14.585 | 13.319 | 9,5 |
-| Nacimiento y cuidado de menor | 4.208 | 3.426 | 22,8 |
-| Gastos no financieros | 183.530 | 170.952 | 7,4 |
+| Cotizaciones | 158.023 | 147.113 | 7,4 |
+| de ellas, Mecanismo de Equidad Intergeneracional | 5.104 | 4.079 | 25,1 |
+| Transferencias del Estado | 45.616 | 41.199 | 10,7 |
+| Ingresos no financieros | 210.010 | 194.749 | 7,8 |
+| Pensiones contributivas | 151.758 | 143.204 | 6,0 |
+| de ellas, jubilación | 112.040 | 105.501 | 6,2 |
+| Bajas por enfermedad (incapacidad temporal) | 16.230 | 14.976 | 8,4 |
+| Nacimiento y cuidado de menor | 4.696 | 3.848 | 22,0 |
+| Gastos no financieros | 202.803 | 188.933 | 7,3 |
 
 Préstamo del Estado previsto en el presupuesto de 2026: 10.004 M€ (no es un ingreso).
 
@@ -322,7 +322,7 @@ Fondo de Reserva a final de 2025: 14.070 millones de euros (Seguridad Social, in
 ## Fuentes
 
 - Eurostat, Ingresos, gastos y saldo de las administraciones públicas: https://ec.europa.eu/eurostat/databrowser/view/gov_10a_main/default/table?lang=es
-- Seguridad Social, Ejecución del presupuesto del sistema de la Seguridad Social hasta septiembre de 2026: https://www.seg-social.es/descarga/es/ResSISTEMA_Septiembre_2026.xlsx
+- Seguridad Social, Ejecución del presupuesto del sistema de la Seguridad Social hasta octubre de 2026: https://www.seg-social.es/descarga/es/ResSISTEMA_Octubre_2026.xlsx
 
 
 ---
@@ -719,8 +719,8 @@ Días que tardan de media en pagar las facturas comerciales desde que se aprueba
 
 | Subsector | Mes | Días | Facturas pendientes (M€) |
 |---|---|---|---|
-| ADMINISTRACIÓN CENTRAL | 2026-09 | 24,5 | 1.582 |
-| FONDOS DE LA SEGURIDAD SOCIAL | 2026-09 | 8,3 | 41 |
+| ADMINISTRACIÓN CENTRAL | 2026-10 | 24,9 | 1.189 |
+| FONDOS DE LA SEGURIDAD SOCIAL | 2026-10 | 8,6 | 30 |
 | ADMINISTRACIÓN REGIONAL | 2026-09 | 26,2 | 5.384 |
 | ADMINISTRACIÓN LOCAL (Cesión) | 2026-09 | 28,9 | 1.278 |
 
@@ -1045,7 +1045,7 @@ Avales: saldo vivo de los avales concedidos por el Estado (Banco de España, Bol
 | 2024 | 124.088 | 7,8 |
 | 2025 | 102.717 | 6,1 |
 
-Último dato (septiembre de 2026): 92.763 M€; programas de la UE 41.101, líneas COVID del ICO 18.466, otras administraciones 28.721, entidades de crédito 0.
+Último dato (octubre de 2026): 88.001 M€; programas de la UE 40.282, líneas COVID del ICO 14.506, otras administraciones 28.721, entidades de crédito 0.
 
 ## Avales por destino (millones de euros, diciembre)
 
@@ -1156,7 +1156,7 @@ Liquidación consolidada de los presupuestos de todas las entidades locales (CON
 | 2023 | 92.217 | 90.047 | 25.887 | 11.963 |
 | 2024 | 99.600 | 91.457 | 26.878 | 10.413 |
 
-Avance 2025 (provisional, elevado a total nacional): ingresos no financieros 107.412, gastos no financieros 99.847.
+Avance 2025 (provisional, elevado a total nacional): ingresos no financieros 107.425, gastos no financieros 99.864.
 
 ## Gasto por políticas, 2024 y 2010 (millones de euros)
 
@@ -1558,7 +1558,7 @@ Serie completa por años, funciones y unidades: https://cuentasenlimpio.es/datos
 
 - Sí: ¿Las diez funciones suman el gasto total? Sí, en los 30 años
 - NO: ¿El total del gasto por funciones es el mismo gasto total de la página de cuentas? Todavía no, por un desfase de versiones de Eurostat: la tabla por funciones cuadra al millón con el gasto total de la versión del 21 de julio de 2026, pero Eurostat ha revisado después el gasto total y aún no ha actualizado la tabla por funciones. Diferencia: 121 millones en 2024 (0,02 %)
-- Sí: ¿El gasto de cada función coincide con la serie de la IGAE? Sí: las diez funciones coinciden al millón de euros en los 30 años (1995–2024)
+- NO: ¿El gasto de cada función coincide con la serie de la IGAE? No del todo: coinciden las diez en 29 de 30 años
 - Sí: ¿Las ocho partes del gasto por tipo suman exactamente el gasto total? Sí, en los 31 años (1995–2025)
 
 
@@ -1644,13 +1644,13 @@ Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). 
 | Paro registrado (SEPE) | 2.422.633 | octubre de 2026 |
 | Tasa de paro (EPA, %) | 10,18 | 2026T3 |
 | Ocupados (EPA, miles) | 22.852,6 | 2026T3 |
-| IPC general, variación anual (%) | 4,9 | octubre de 2026 |
-| IPC subyacente, variación anual (%) | 3,1 | octubre de 2026 |
+| IPC general, variación anual (%) | 4,1 | noviembre de 2026 |
+| IPC subyacente, variación anual (%) | 2,6 | noviembre de 2026 |
 | PIB real, variación interanual (%) | 2,66 | 2026T3 |
-| Pensiones contributivas en vigor | 10.565.782 | octubre de 2026 |
-| Nómina mensual de pensiones contributivas (millones de €) | 14.540 | octubre de 2026 |
-| Pensión contributiva media (€/mes) | 1.376,14 | octubre de 2026 |
-| Afiliados por pensión | 2,14 | octubre de 2026 |
+| Pensiones contributivas en vigor | 10.568.107 | noviembre de 2026 |
+| Nómina mensual de pensiones contributivas (millones de €) | 14.574 | noviembre de 2026 |
+| Pensión contributiva media (€/mes) | 1.379,05 | noviembre de 2026 |
+| Afiliados por pensión | — | noviembre de 2026 |
 | Rentabilidad del bono a 10 años (%) | 4,066 | octubre de 2026 |
 | Prima de riesgo frente a Alemania (puntos básicos) | 65 | octubre de 2026 |
 | Tipo de interés medio de la deuda del Estado en circulación (%) | 2,489 | octubre de 2026 |
@@ -1667,7 +1667,7 @@ Cuál usar para el paro: la EPA (encuesta del INE, trimestral) es la cifra inter
 - SEPE, Paro registrado por sectores, últimos diez años (datos de avance): https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/xls/empleo/evolparoseries.xls
 - INE, EPA: ocupados (miles): https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/EPA387796?nult=5000
 - INE, IPC: índice general, variación anual (%): https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC290750?nult=5000
-- Seguridad Social, Evolución mensual de las pensiones del sistema (avance mensual del INSS): https://www.seg-social.es/wps/wcm/connect/wss/d8a9c4fd-04ac-4814-9bae-6971cdb35250/202610_Avance+mensual.xlsx?MOD=AJPERES
+- Seguridad Social, Evolución mensual de las pensiones del sistema (avance mensual del INSS): https://www.seg-social.es/wps/wcm/connect/wss/d8a9c4fd-04ac-4814-9bae-6971cdb35250/202611_Avance+mensual.xlsx?MOD=AJPERES
 - BCE, Rentabilidad de la deuda pública a 10 años, España y Alemania (criterio de convergencia, media mensual): https://data-api.ecb.europa.eu/service/data/IRS/M.ES+DE.L.L40.CI.0000.EUR.N.Z?format=csvdata&detail=dataonly
 - Tesoro Público, Tipo de interés medio de la deuda del Estado en circulación (último año): https://www.tesoro.es/documents/d/tesoro/03-xlsx
 - Tesoro Público, Vida media de la deuda del Estado: https://www.tesoro.es/documents/d/tesoro/02-xlsx
@@ -1811,7 +1811,7 @@ Acumulado en los diez primeros años: unos 102.587 millones de €. Las letras (
 
 **Sueldos públicos.** Remuneración de asalariados de las administraciones en 2025 (D.1, sueldos y cotizaciones del empleador): 181.502 millones de € (23,7 % de su gasto); Estado 32.574, comunidades 113.282, local 32.491, fondos de la Seguridad Social 3.155. Una subida del X % de todos los sueldos cuesta X % de esas cifras al año (mismo personal; sin contar lo que vuelve en IRPF y cotizaciones del trabajador).
 
-**Número de pensiones.** 10.565.782 pensiones contributivas con una media de 1.376,14 € al mes (octubre de 2026); cada 100.000 pensiones más a esa media cuestan unos 1.927 millones de € al año (14 pagas). Afiliados por pensión: 2,14; con N pensiones más y el mismo empleo, pasa a afiliados por pensión × pensiones ÷ (pensiones + N).
+**Número de pensiones.** 10.568.107 pensiones contributivas con una media de 1.379,05 € al mes (noviembre de 2026); cada 100.000 pensiones más a esa media cuestan unos 1.931 millones de € al año (14 pagas). Afiliados por pensión: —; con N pensiones más y el mismo empleo, pasa a afiliados por pensión × pensiones ÷ (pensiones + N).
 
 **Empleo y cotizaciones.** Cotizaciones de los fondos de la Seguridad Social en 2025: 212.754 millones de €; afiliados medios: 21.635.194; cotización media por afiliado (cálculo nuestro): 9.834 € al año. Cada 100.000 afiliados más que coticen la media: unos 983 millones de € al año. No incluye el ahorro en paro ni el IRPF o el IVA.
 

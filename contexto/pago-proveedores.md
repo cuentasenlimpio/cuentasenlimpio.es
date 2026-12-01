@@ -10,8 +10,8 @@ Días que tardan de media en pagar las facturas comerciales desde que se aprueba
 
 | Subsector | Mes | Días | Facturas pendientes (M€) |
 |---|---|---|---|
-| ADMINISTRACIÓN CENTRAL | 2026-09 | 24,5 | 1.582 |
-| FONDOS DE LA SEGURIDAD SOCIAL | 2026-09 | 8,3 | 41 |
+| ADMINISTRACIÓN CENTRAL | 2026-10 | 24,9 | 1.189 |
+| FONDOS DE LA SEGURIDAD SOCIAL | 2026-10 | 8,6 | 30 |
 | ADMINISTRACIÓN REGIONAL | 2026-09 | 26,2 | 5.384 |
 | ADMINISTRACIÓN LOCAL (Cesión) | 2026-09 | 28,9 | 1.278 |
 

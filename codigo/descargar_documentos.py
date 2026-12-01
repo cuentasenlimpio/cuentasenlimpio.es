@@ -24,7 +24,7 @@ CATALOGO = CODIGO / "promesas" / "documentos.json"
 
 
 def bajar(url):
-    peticion = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"})
+    peticion = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
     with urllib.request.urlopen(peticion, timeout=180) as r:
         return r.read()
 

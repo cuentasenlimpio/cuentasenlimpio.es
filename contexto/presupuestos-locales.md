@@ -33,7 +33,7 @@ Liquidación consolidada de los presupuestos de todas las entidades locales (CON
 | 2023 | 92.217 | 90.047 | 25.887 | 11.963 |
 | 2024 | 99.600 | 91.457 | 26.878 | 10.413 |
 
-Avance 2025 (provisional, elevado a total nacional): ingresos no financieros 107.412, gastos no financieros 99.847.
+Avance 2025 (provisional, elevado a total nacional): ingresos no financieros 107.425, gastos no financieros 99.864.
 
 ## Gasto por políticas, 2024 y 2010 (millones de euros)
 

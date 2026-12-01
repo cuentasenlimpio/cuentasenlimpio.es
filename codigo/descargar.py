@@ -366,7 +366,7 @@ def main():
         import re
         pagina_pens = ("https://www.seg-social.es/wps/portal/wss/internet/EstadisticasPresupuestosEstudios/Estadisticas/"
                        "EST23/ee1edbd1-84be-4848-91b1-f2e3e840dffe")
-        peticion = urllib.request.Request(pagina_pens, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"})
+        peticion = urllib.request.Request(pagina_pens, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
         with urllib.request.urlopen(peticion, timeout=120) as r:
             texto = r.read().decode("utf-8", errors="replace")
         m = re.search(r'href="(/wps/wcm/connect/wss/[^"?]+_Avance\+mensual\.xlsx)\?', texto)
@@ -384,7 +384,7 @@ def main():
         import html as html_
         import re
         pag_ue = "https://commission.europa.eu/strategy-and-policy/eu-budget/long-term-eu-budget/2021-2027/spending-and-revenue_en"
-        with urllib.request.urlopen(urllib.request.Request(pag_ue, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120) as r:
+        with urllib.request.urlopen(urllib.request.Request(pag_ue, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120) as r:
             texto_ue = r.read().decode("utf-8", errors="replace")
         m_ue = re.search(r'href="([^"]*spending_and_revenue_2000-(\d{4})\.xlsx)"', texto_ue)
         if m_ue:
@@ -404,7 +404,7 @@ def main():
         import html as html_
         import re
         pag_rcp = "https://funcionpublica.digital.gob.es/funcion-publica/rcp/boletin.html"
-        with urllib.request.urlopen(urllib.request.Request(pag_rcp, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120) as r:
+        with urllib.request.urlopen(urllib.request.Request(pag_rcp, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120) as r:
             texto_rcp = r.read().decode("utf-8", errors="replace")
         vistos_rcp = set()
         for m_rcp in re.finditer(r'href="(/content/dam/[^"]*/rcp/boletin/(\d{4})_(\d{2})/[^"]*\.zip)"', texto_rcp):
@@ -428,7 +428,7 @@ def main():
 
     def es_excel(url):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120) as r:
                 return r.read(4) in (b"PK\x03\x04", b"\xd0\xcf\x11\xe0")
         except (urllib.error.URLError, TimeoutError):
             return False
@@ -457,7 +457,7 @@ def main():
                  "Informes_Anuales_de_Recaudacion_Tributaria/Ejercicio_{año}/Cuadro_{c}_es_es.xlsx")
     for año_iart in (ahora.year - 1, ahora.year - 2):
         try:
-            with urllib.request.urlopen(urllib.request.Request(base_iart.format(año=año_iart, c="1.3"), headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(base_iart.format(año=año_iart, c="1.3"), headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120) as r:
                 hay_iart = r.read(2) == b"PK"
         except (urllib.error.URLError, TimeoutError):
             hay_iart = False
@@ -479,7 +479,7 @@ def main():
     import html as html_
     import re
     base_irpf = "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpf/{año}/"
-    leer = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120).read().decode("utf-8", errors="replace")
+    leer = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120).read().decode("utf-8", errors="replace")
     for año_irpf in (ahora.year - 2, ahora.year - 3):
         try:
             casa = leer(base_irpf.format(año=año_irpf) + "home.html")
@@ -510,7 +510,7 @@ def main():
         año_ss = ahora.year - (1 if ahora.month - 1 - atras < 0 else 0)
         url_ss = f"https://www.seg-social.es/descarga/es/ResSISTEMA_{meses_ss[mes_i]}_{año_ss}.xlsx"
         try:
-            with urllib.request.urlopen(urllib.request.Request(url_ss, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120) as r:
+            with urllib.request.urlopen(urllib.request.Request(url_ss, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120) as r:
                 es_excel = r.read(2) == b"PK"
         except (urllib.error.URLError, TimeoutError):
             es_excel = False
@@ -528,7 +528,7 @@ def main():
         import html as html_
         import re
         pagina_dv = "https://www.hacienda.gob.es/es-ES/CDI/Paginas/SistemasFinanciacionDeuda/InformacionEELLs/DeudaViva.aspx"
-        with urllib.request.urlopen(urllib.request.Request(pagina_dv, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"}), timeout=120) as r:
+        with urllib.request.urlopen(urllib.request.Request(pagina_dv, headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"}), timeout=120) as r:
             texto = r.read().decode("utf-8", errors="replace")
         enlaces = sorted({(int(m.group(1)), html_.unescape(m.group(0))) for m in
                           re.finditer(r"/cdi/sist[^\"]*?informacioneells/(\d{4})/deuda-viva-ayuntamientos-\d{6}\.xlsx", texto, re.I)})
@@ -565,7 +565,7 @@ def main():
                                f"cuadros-liquidacion-{a}.xlsx", "extension": "xlsx"})
 
     for t in PAGINAS:
-        peticion = urllib.request.Request(t["url"], headers={"User-Agent": "Mozilla/5.0 (cuentas del pais)"})
+        peticion = urllib.request.Request(t["url"], headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
         try:
             with urllib.request.urlopen(peticion, timeout=120, context=contexto_para(t["url"])) as r:
                 cuerpo = r.read()
@@ -602,7 +602,7 @@ def main():
     import html as html_
     import re
     for listado in LISTADOS:
-        peticion = urllib.request.Request(listado["pagina"], headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"})
+        peticion = urllib.request.Request(listado["pagina"], headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
         with urllib.request.urlopen(peticion, timeout=120) as r:
             pagina = r.read().decode("utf-8", errors="replace")
         base = re.match(r"https?://[^/]+", listado["pagina"]).group(0)
@@ -621,7 +621,7 @@ def main():
                      "EjecucionPresupuestaria/Paginas/imejecucionpresupuesto{año}.aspx")
         for año in range(liquidados[-1], ahora.year):
             try:
-                peticion = urllib.request.Request(base_ejec.format(año=año), headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"})
+                peticion = urllib.request.Request(base_ejec.format(año=año), headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
                 with urllib.request.urlopen(peticion, timeout=120) as r:
                     pagina = r.read().decode("utf-8", errors="replace")
             except urllib.error.HTTPError:
@@ -642,7 +642,7 @@ def main():
 
     def mensuales(sufijo):
         try:
-            peticion = urllib.request.Request(pag_ejec.format(sufijo=sufijo), headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"})
+            peticion = urllib.request.Request(pag_ejec.format(sufijo=sufijo), headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
             with urllib.request.urlopen(peticion, timeout=120) as r:
                 pagina = r.read().decode("utf-8", errors="replace")
         except (urllib.error.URLError, TimeoutError):
@@ -670,7 +670,7 @@ def main():
     else:
         print("AVISO ejec_mes: no se encontró la ejecución mensual del año en curso")
     for t in PAGINAS_DIN:
-        peticion = urllib.request.Request(t["url"], headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)"})
+        peticion = urllib.request.Request(t["url"], headers={"User-Agent": "Mozilla/5.0 (cuentas en limpio)", "Accept-Language": "es-ES,es;q=0.9"})
         try:
             with urllib.request.urlopen(peticion, timeout=120) as r:
                 cuerpo = r.read()
