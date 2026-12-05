@@ -1,6 +1,6 @@
 # La deuda de las entidades locales (ayuntamientos, diputaciones, cabildos)
 
-Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). Índice: https://cuentasenlimpio.es/llms.txt. Generado el 4 de diciembre de 2026 con los mismos datos que la página https://cuentasenlimpio.es/deuda-local.html.
+Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). Índice: https://cuentasenlimpio.es/llms.txt. Generado el 5 de diciembre de 2026 con los mismos datos que la página https://cuentasenlimpio.es/deuda-local.html.
 
 **Cómo citar:** «Cuentas en limpio (https://cuentasenlimpio.es)», con enlace a https://cuentasenlimpio.es/deuda-local.html y la fecha de consulta, y además la fuente oficial que figura junto a cada dato.
 
@@ -59,19 +59,19 @@ Deuda PDE (la misma definición que la de todas las administraciones) de las cor
 
 | Ciudad de más de 300.000 habitantes | Millones de euros | € por habitante (cálculo nuestro) |
 |---|---|---|
-| Alacant/Alicante | 22,7 | 62 |
-| Barcelona | 1.287,4 | 743 |
-| Bilbao | 49,7 | 142 |
+| Alacant/Alicante | 22,7 | 61 |
+| Barcelona | 1.287,4 | 744 |
+| Bilbao | 49,7 | 140 |
 | Córdoba | 130,4 | 403 |
-| Madrid | 1.560,7 | 445 |
-| Murcia | 250,8 | 523 |
-| Málaga | 197,3 | 329 |
-| Palma | 122,1 | 281 |
+| Madrid | 1.560,7 | 448 |
+| Murcia | 250,8 | 515 |
+| Málaga | 197,3 | 327 |
+| Palma | 122,1 | 279 |
 | Palmas de Gran Canaria, Las | 0,1 | 0 |
-| Sevilla | 128,9 | 187 |
-| Valladolid | 143,5 | 474 |
-| València | 69,6 | 83 |
-| Zaragoza | 531,6 | 767 |
+| Sevilla | 128,9 | 184 |
+| Valladolid | 143,5 | 470 |
+| València | 69,6 | 82 |
+| Zaragoza | 531,6 | 757 |
 
 ## Fuentes
 
