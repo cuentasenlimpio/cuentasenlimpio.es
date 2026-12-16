@@ -1,6 +1,6 @@
 # Economía: empleo, paro, precios, pensiones, deuda en el mercado y población
 
-Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). Índice: https://cuentasenlimpio.es/llms.txt. Generado el 15 de diciembre de 2026 con los mismos datos que la página https://cuentasenlimpio.es/economia.html.
+Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). Índice: https://cuentasenlimpio.es/llms.txt. Generado el 16 de diciembre de 2026 con los mismos datos que la página https://cuentasenlimpio.es/economia.html.
 
 **Cómo citar:** «Cuentas en limpio (https://cuentasenlimpio.es)», con enlace a https://cuentasenlimpio.es/economia.html y la fecha de consulta, y además la fuente oficial que figura junto a cada dato.
 
@@ -12,7 +12,7 @@ Parte de la zona de contexto de Cuentas en limpio (https://cuentasenlimpio.es). 
 | Paro registrado (SEPE) | 2.418.399 | noviembre de 2026 |
 | Tasa de paro (EPA, %) | 10,18 | 2026T3 |
 | Ocupados (EPA, miles) | 22.852,6 | 2026T3 |
-| IPC general, variación anual (%) | 4,1 | noviembre de 2026 |
+| IPC general, variación anual (%) | 4,0 | noviembre de 2026 |
 | IPC subyacente, variación anual (%) | 2,6 | noviembre de 2026 |
 | PIB real, variación interanual (%) | 2,66 | 2026T3 |
 | Pensiones contributivas en vigor | 10.568.107 | noviembre de 2026 |
